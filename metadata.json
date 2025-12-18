@@ -1,0 +1,5 @@
+{
+  "name": "Steam Game Value Optimizer",
+  "description": "Calculate the 'Indicator' value of your game library by comparing playtime duration vs. scores. Batch process game lists and export to Excel.",
+  "requestFramePermissions": []
+}
